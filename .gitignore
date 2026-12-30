@@ -1,0 +1,19 @@
+# Build results
+target/
+out/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.zip
+*.exe
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
