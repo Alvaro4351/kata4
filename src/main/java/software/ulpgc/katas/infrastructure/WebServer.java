@@ -6,7 +6,6 @@ import io.javalin.http.Context;
 import io.javalin.http.Handler;
 import io.javalin.http.HttpStatus;
 import io.javalin.json.JsonMapper;
-import org.jetbrains.annotations.NotNull;
 import software.ulpgc.katas.application.domain.DriverNotFoundException;
 import software.ulpgc.katas.application.domain.InvalidDataException;
 import software.ulpgc.katas.infrastructure.dto.ErrorResponse;
