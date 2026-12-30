@@ -1,4 +1,4 @@
-package software.ulpgc.katas.infrastructure;
+package software.ulpgc.katas.infrastructure.dto;
 
 import software.ulpgc.katas.application.domain.Driver;
 

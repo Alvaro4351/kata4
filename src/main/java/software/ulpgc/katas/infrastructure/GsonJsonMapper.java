@@ -3,7 +3,6 @@ package software.ulpgc.katas.infrastructure;
 import com.google.gson.Gson;
 import com.google.gson.JsonParseException;
 import io.javalin.json.JsonMapper;
-import org.jetbrains.annotations.NotNull;
 import software.ulpgc.katas.application.domain.InvalidDataException;
 
 import java.lang.reflect.Type;
