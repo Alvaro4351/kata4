@@ -3,15 +3,14 @@ package software.ulpgc.katas.infrastructure.endpoints;
 import io.javalin.http.Context;
 import io.javalin.http.Handler;
 import io.javalin.http.HttpStatus;
-import org.jetbrains.annotations.NotNull;
 import software.ulpgc.katas.application.domain.Driver;
 import software.ulpgc.katas.application.domain.InvalidDataException;
 import software.ulpgc.katas.application.usecases.UseCase;
 
-public class FindDriverEndpoint implements Handler {
+public class FindDriverEndPoint implements Handler {
     private final UseCase<Integer, Driver> findDriver;
 
-    public FindDriverEndpoint(UseCase<Integer, Driver> findDriver) {
+    public FindDriverEndPoint(UseCase<Integer, Driver> findDriver) {
         this.findDriver = findDriver;
     }
 
