@@ -18,7 +18,7 @@ public record Driver(int number, String name, String team) {
         return text != null && !text.isBlank();
     }
 
-    private void require(boolean condition, String message) {
+    private static void require(boolean condition, String message) {
         if (! condition) throw  new InvalidDataException(message);
     }
 
