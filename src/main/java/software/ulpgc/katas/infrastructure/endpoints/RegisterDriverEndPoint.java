@@ -16,7 +16,7 @@ public class RegisterDriverEndPoint implements Handler {
     }
 
     @Override
-    public void handle(Context context) throws Exception {
+    public void handle(Context context) {
         Driver driver = registerDriver.execute(driverFrom(context));
         context.status(HttpStatus.CREATED).json(driver);
     }
