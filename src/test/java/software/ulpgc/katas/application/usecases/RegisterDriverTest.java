@@ -29,5 +29,6 @@ public class RegisterDriverTest {
         registerDriver.execute(LECLERC);
 
         assertThrows(InvalidDataException.class, () -> registerDriver.execute(SAME_NUMBER));
+        assertEquals(Optional.of(LECLERC), repository.findBy(16));
     }
 }
