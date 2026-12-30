@@ -15,7 +15,7 @@ public class FindDriverEndPoint implements Handler {
     }
 
     @Override
-    public void handle(Context context) throws Exception {
+    public void handle(Context context) {
         Driver driver = findDriver.execute(numberFrom(context));
         context.status(HttpStatus.OK).json(driver);
     }
