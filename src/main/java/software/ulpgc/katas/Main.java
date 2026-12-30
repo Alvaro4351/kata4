@@ -15,8 +15,8 @@ import java.util.List;
 public class Main {
     private static final int PORT = 8080;
     private static final List<Driver> SAMPLE_DRIVERS = List.of(
-            new Driver(16, "Charles Leclerc", "Ferrari"),
-            new Driver(44, "Lewis Hamilton", "Ferrari")
+            new Driver(14, "Fernando Alonso", "Aston Martin"),
+            new Driver(55, "Carlos Sainz", "Williams")
     );
 
     public static void main(String[] args) {
