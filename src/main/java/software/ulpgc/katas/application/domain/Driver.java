@@ -1,13 +1,13 @@
 package software.ulpgc.katas.application.domain;
 
-import software.ulpgc.katas.domain.model.InvalidDataException;
+
 
 public record Driver(int number, String name, String team) {
     private static final int MIN_NUMBER = 1;
     private static final int MAX_NUMBER = 99;
 
     public Driver {
-        require(isInRange(number), "number must be between 1 and 99" );
+        require(isInRange(number), "driver number must be from 1 to 99" );
         require(isPresent(name), "name is required");
         require(isPresent(team), "team is required");
     }
